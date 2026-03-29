@@ -7,6 +7,8 @@ import entrega from "../../assets/entrega.jpg";
 import dia_teste from "../../assets/dia-teste2.jpg";
 import page_inicio_balanca from "../../assets/page_inicio_balanca.png";
 import balanca_gif from "../../assets/gif_balanca.gif";
+import balanca_instituto from "../../assets/balanca-instituto.jpg";
+import video_teste from "../../assets/test_balanca_prato.mp4";
 import logo from "../../assets/logo2.png";
 import {
   FaChartBar,
@@ -126,6 +128,12 @@ export default function Inicio() {
             <img src={dia_teste} />
             <img src={page_inicio_balanca} />
             <img src={balanca_gif} />
+            <img src={balanca_instituto} />
+            <video
+            src={video_teste}
+            controls
+            className="doc-video"
+            />
           </div>
         </section>
 

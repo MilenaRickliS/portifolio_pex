@@ -93,6 +93,10 @@
   width: 300px;
   border-radius: 12px;
 }
+.doc-video {
+  width: 300px;
+  border-radius: 12px;
+}
 
 /* Responsivo */
 @media (max-width: 768px) {
