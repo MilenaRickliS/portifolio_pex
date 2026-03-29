@@ -1,0 +1,102 @@
+.doc {
+  padding: 40px 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.doc h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #1e3a8a;
+}
+
+/* Seções */
+.doc-section {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.doc-section h2 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+/* Grid */
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.doc-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #1e3a8a;
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.doc-card:hover {
+  background: #2563eb;
+  transform: translateY(-5px);
+}
+
+.doc-card svg {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Destaque */
+.doc-card.destaque {
+  background: #0f172a;
+}
+
+/* Links grandes */
+.doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #1e3a8a;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 999px;
+
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.doc-link:hover {
+  background: #2563eb;
+}
+
+/* Imagens */
+.doc-images {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.doc-images img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .doc-images {
+    justify-content: center;
+  }
+}
